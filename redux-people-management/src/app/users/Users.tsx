@@ -4,7 +4,6 @@ import styles from "./User.module.css";
 import { deleteUser, selectUser } from "./userSlice";
 
 export const Users = () => {
- 
   const navigate = useNavigate();
   const users = useAppSelector(selectUser);
   const dispatch = useAppDispatch();
@@ -13,7 +12,6 @@ export const Users = () => {
     <div className={styles.container}>
       <div className={styles.header}>
         <h2 className={styles.title}>Users {users.length}</h2>
-
       </div>
 
       <div className={styles.tableWrapper}>
@@ -46,8 +44,12 @@ export const Users = () => {
                     Delete
                   </button>
 
-                  <button  onClick={() => navigate(`/edit/${user.id}`)}
-                  className={styles.editButton}>Edit</button>
+                  <button
+                    onClick={() => navigate(`/edit/${user.id}`)}
+                    className={styles.editButton}
+                  >
+                    Edit
+                  </button>
                 </td>
               </tr>
             ))}

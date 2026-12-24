@@ -1,8 +1,8 @@
 import type { Action, ThunkAction } from "@reduxjs/toolkit";
 import { combineSlices, configureStore } from "@reduxjs/toolkit";
 import { setupListeners } from "@reduxjs/toolkit/query";
-import { counterSlice } from "../features/counter/counterSlice";
-import { quotesApiSlice } from "../features/quotes/quotesApiSlice";
+import { counterSlice } from "./features/counter/counterSlice";
+import { quotesApiSlice } from "./features/quotes/quotesApiSlice";
 import { usersSlice } from "./users/userSlice";
 
 // `combineSlices` automatically combines the reducers using

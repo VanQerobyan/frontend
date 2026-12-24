@@ -3,8 +3,8 @@
 // These are optional, but may simplify some of your code.
 
 import type { PayloadAction } from "@reduxjs/toolkit"
-import { createAppSlice } from "../../app/createAppSlice"
-import type { AppThunk } from "../../app/store"
+import { createAppSlice } from "../../createAppSlice"
+import type { AppThunk } from "../../store"
 import { fetchCount } from "./counterAPI"
 
 export type CounterSliceState = {

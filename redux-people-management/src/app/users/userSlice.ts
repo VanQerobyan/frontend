@@ -37,7 +37,7 @@ export const usersSlice = createSlice({
             state.list = state.list.filter(user => user.id !== action.payload);
         },
         addUser: (state: State, action: PayloadAction<AddedUser>) => {
-            const newUser = {id: state.list.length + 1, ...action.payload};
+            const newUser = {id: Math.max(0, ...state.list.map(user => user.id)) + 1, ...action.payload};
             state.list.push(newUser)
         },
         editUser: (state: State, action: PayloadAction<User>) => {

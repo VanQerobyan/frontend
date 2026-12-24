@@ -3,7 +3,7 @@
 
 import type { PayloadAction } from "@reduxjs/toolkit"
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit"
-import type { AppThunk, RootState } from "../../app/store"
+import type { AppThunk, RootState } from "../../store"
 import { fetchCount } from "./counterAPI"
 
 // Define the TS type for the counter slice's state

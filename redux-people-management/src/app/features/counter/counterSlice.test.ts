@@ -1,5 +1,5 @@
-import type { AppStore } from "../../app/store"
-import { makeStore } from "../../app/store"
+import type { AppStore } from "../../store"
+import { makeStore } from "../../store"
 import type { CounterState } from "./counterSlice"
 import {
   counterSlice,
