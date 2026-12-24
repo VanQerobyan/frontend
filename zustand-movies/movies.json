@@ -1,0 +1,47 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "The Godfather Part II",
+      "year": 2010,
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5epo_Ro42Y0uzIruxCNBDPMIzxIacbMAtxPxScHnVEA&s"
+    },
+    {
+      "id": "2",
+      "title": "Interstellar",
+      "year": 2014,
+      "poster": "https://m.media-amazon.com/images/I/91-bzHmSfAL.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfE_qrYMBZ_JB8om-34WGaZARhpX26yWRttqIDvn4_7l--UzX8mxKcPrc59IcvTpEA_G8gPA&s=10"
+    },
+    {
+      "id": "4",
+      "title": "The Matrix",
+      "year": 1999,
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCWXVvfvZR3oe7PCMM0exwV0dObOTKvLfSM-bjvKpQ1VegKXuCtq6aBrxqbIgUNxMbfavy&s=10"
+    },
+    {
+      "id": "5",
+      "title": "Gladiator",
+      "year": 2000,
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjzT2Ev_J0xtCX_zOC56YPL9zwt4PhFu79jO171BhtfCNYUI4SFo9dmwqJkw1753NUYvMuKg&s=10"
+    },
+    {
+      "id": "6",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf1DK32xKMQzqSl8wnY1BLVu_gdwsRYzVSNM6A03r6c-fEwrif8raKzkFRuerw1KHdDICvOw&s=10"
+    },
+    {
+      "title": "Schindler's List",
+      "year": 1993,
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDamS313reFwrSpbNAS5Vc3ThDQctKP7cuyBBTPKxxkDPKjCkaFNxjXi0VdhJSZWLcFyV_&s=10",
+      "id": "10"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
