@@ -1,0 +1,172 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "authorId": 1,
+      "year": 1997,
+      "genre": "fantasy",
+      "available": true
+    },
+    {
+      "id": 2,
+      "title": "Harry Potter and the Chamber of Secrets",
+      "authorId": 1,
+      "year": 1998,
+      "genre": "fantasy",
+      "available": false
+    },
+    {
+      "id": 3,
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "authorId": 1,
+      "year": 1999,
+      "genre": "fantasy",
+      "available": true
+    },
+    {
+      "id": 4,
+      "title": "The Hobbit",
+      "authorId": 2,
+      "year": 1937,
+      "genre": "fantasy",
+      "available": true
+    },
+    {
+      "id": 5,
+      "title": "The Fellowship of the Ring",
+      "authorId": 2,
+      "year": 1954,
+      "genre": "fantasy",
+      "available": false
+    },
+    {
+      "id": 6,
+      "title": "The Two Towers",
+      "authorId": 2,
+      "year": 1954,
+      "genre": "fantasy",
+      "available": true
+    },
+    {
+      "id": 7,
+      "title": "Nineteen Eighty-Four",
+      "authorId": 3,
+      "year": 1949,
+      "genre": "dystopian fiction",
+      "available": true
+    },
+    {
+      "id": 8,
+      "title": "Animal Farm",
+      "authorId": 3,
+      "year": 1945,
+      "genre": "political satire",
+      "available": false
+    },
+    {
+      "title": "aslk",
+      "author": "a;m;sm;do",
+      "year": "2019",
+      "genre": "asld",
+      "id": 9
+    },
+    {
+      "title": "jqiofew",
+      "author": "nasofjnas",
+      "year": "2019",
+      "genre": "anslonmdasfi",
+      "id": 10
+    },
+    {
+      "title": "jqiofew",
+      "author": "nasofjnas",
+      "year": "2019",
+      "genre": "anslonmdasfi",
+      "id": 11
+    },
+    {
+      "title": "giqor",
+      "author": "hivhannes tumanyan",
+      "year": "2019",
+      "genre": "adubias",
+      "id": 12
+    },
+    {
+      "title": "giqor",
+      "author": "hivhannes tumanyan",
+      "year": "2019",
+      "genre": "adubias",
+      "id": 13
+    },
+    {
+      "title": "jaikw",
+      "author": "wwww",
+      "year": "48485",
+      "genre": "wwww",
+      "id": 14
+    },
+    {
+      "title": "jaikw",
+      "author": "wwww",
+      "year": "48485",
+      "genre": "wwww",
+      "id": 15
+    },
+    {
+      "title": "jaikw",
+      "author": "wwww",
+      "year": "48485",
+      "genre": "wwww",
+      "id": 16
+    },
+    {
+      "title": "jaikw",
+      "author": "wwww",
+      "year": "48485",
+      "genre": "wwww",
+      "authorId": 10,
+      "id": 17
+    }
+  ],
+  "authors": [
+    {
+      "id": 1,
+      "name": "J. K. Rowling"
+    },
+    {
+      "id": 2,
+      "name": "J. R. R. Tolkien"
+    },
+    {
+      "id": 3,
+      "name": "George Orwell"
+    },
+    {
+      "id": 4
+    },
+    {
+      "id": 5
+    },
+    {
+      "name": "wwww",
+      "id": 6
+    },
+    {
+      "name": "wwww",
+      "id": 7
+    },
+    {
+      "name": "wwww",
+      "id": 8
+    },
+    {
+      "name": "wwww",
+      "id": 9
+    },
+    {
+      "name": "wwww",
+      "id": 10
+    }
+  ]
+}
